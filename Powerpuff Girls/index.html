@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Catch the powerpuff girls</title>
+  </head>
+  <body>
+    <div class="screen">
+      <h1>Catch The powerpuff girls</h1>
+      <button class="btn" id="start-btn">Play Game</button>
+    </div>
+
+    <div class="screen">
+      <h1>Who’s your favorite Powerpuff girls</h1>
+      <ul class="girls-list">
+        <li>
+          <button class="choose-girls-btn">
+            <p>Blossom</p>
+            <img src="Blossom.png" alt="Blossom">
+          </button>
+        </li>
+        <li>
+          <button class="choose-girls-btn">
+            <p>bubbles</p>
+            <img
+               src="bubbles.png"
+               alt="bubbles"
+               width="726"
+               style="object-fit: contain;"
+               />
+          </button>
+        </li>
+        <li>
+          <button class="choose-girls-btn">
+            <p>buttercup</p>
+            <img
+               src="buttercup.png"
+               alt="buttercup"
+               />
+          </button>
+        </li>
+      </ul>
+    </div>
+
+    <div class="screen game-container" id="game-container">
+      <h3 id="time" class="time">Time: 00:00</h3>
+      <h3 id="score" class="score">Score: 0</h3>
+      <h5 id="message" class="message">
+        Are you annoyed yet? <br>
+        You are playing an impossible game!!
+      </h5>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
